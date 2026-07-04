@@ -1,0 +1,7 @@
+event_id,event_date,instrument,country,event_type,description,source_url
+mexico_opening_win_south_africa_2026,2026-06-11,DEXMXUS,Mexico,group_stage_win,Mexico 2-0 South Africa,https://www.sbnation.com/soccer/1117513/world-cup-schedule-2026-how-to-watch-every-match-scores-and-more
+mexico_group_win_south_korea_2026,2026-06-18,DEXMXUS,Mexico,group_stage_win,Mexico 1-0 South Korea,https://www.sbnation.com/soccer/1117513/world-cup-schedule-2026-how-to-watch-every-match-scores-and-more
+mexico_group_win_czechia_2026,2026-06-24,DEXMXUS,Mexico,group_stage_win,Mexico 3-0 Czechia,https://www.sbnation.com/soccer/1117513/world-cup-schedule-2026-how-to-watch-every-match-scores-and-more
+canada_opening_draw_bosnia_2026,2026-06-12,DEXCAUS,Canada,group_stage_draw,Canada 1-1 Bosnia and Herzegovina,https://www.sbnation.com/soccer/1117513/world-cup-schedule-2026-how-to-watch-every-match-scores-and-more
+canada_group_win_qatar_2026,2026-06-18,DEXCAUS,Canada,group_stage_win,Canada 6-0 Qatar,https://www.sbnation.com/soccer/1117513/world-cup-schedule-2026-how-to-watch-every-match-scores-and-more
+canada_group_loss_switzerland_2026,2026-06-24,DEXCAUS,Canada,group_stage_loss,Switzerland 2-1 Canada,https://www.sbnation.com/soccer/1117513/world-cup-schedule-2026-how-to-watch-every-match-scores-and-more

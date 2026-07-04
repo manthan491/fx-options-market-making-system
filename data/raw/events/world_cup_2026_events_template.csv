@@ -1,0 +1,4 @@
+event_id,event_date,instrument,country,event_type,description,source_url
+mexico_match_example,YYYY-MM-DD,DEXMXUS,Mexico,match_or_elimination,Replace this row with verified event details,https://www.fifa.com/
+canada_match_example,YYYY-MM-DD,DEXCAUS,Canada,match_or_elimination,Replace this row with verified event details,https://www.fifa.com/
+
